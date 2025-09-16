@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="css/components/button.css">
+    <link rel="stylesheet" href="css/components/form.css">
+</head>
+
+<body>
+    <header>
+        <h1>Book an Appointment</h1>
+        <nav>
+            <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="appointment-section">
+            <div class="auth-card">
+                <h2>New Appointment</h2>
+                <form id="appointment-form">
+                    <div class="form-group">
+                        <label for="doctor-select">Select a Doctor</label>
+                        <select id="doctor-select" name="doctorId" required>
+                            <option value="">-- Please select a doctor --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="appointment-time">Appointment Date & Time</label>
+                        <input type="datetime-local" id="appointment-time" name="appointmentTime" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="appointment-reason">Reason for Visit</label>
+                        <textarea id="appointment-reason" name="reason" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Book Appointment</button>
+                    <div class="error-message" id="appointment-error"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/router.js"></script>
+    <script src="../js/api.js"></script>
+    <script src="../js/book-appointment.js"></script>
+</body>
+
+</html>
