@@ -11,7 +11,6 @@
   - [Getting Started]
   - [API Endpoints]
   - [Project Structure]
-  - [License]
 
 -----
 
